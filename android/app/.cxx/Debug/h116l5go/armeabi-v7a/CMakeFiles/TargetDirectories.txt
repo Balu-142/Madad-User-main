@@ -1,0 +1,2 @@
+D:/Rani_projects/Madad-User-main/Madad-User-main/android/app/.cxx/Debug/h116l5go/armeabi-v7a/CMakeFiles/edit_cache.dir
+D:/Rani_projects/Madad-User-main/Madad-User-main/android/app/.cxx/Debug/h116l5go/armeabi-v7a/CMakeFiles/rebuild_cache.dir
